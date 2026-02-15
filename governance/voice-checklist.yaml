@@ -1,0 +1,39 @@
+{
+  "required_sections": [
+    "Hook",
+    "Evidence",
+    "Strategy",
+    "Action"
+  ],
+  "polite_markers": [
+    "です",
+    "ます",
+    "ください",
+    "でしょう",
+    "ありません",
+    "いたします"
+  ],
+  "polite_marker_min_count": 2,
+  "required_strategy_markers": [
+    "戦略",
+    "打ち手",
+    "構造",
+    "優先順位",
+    "再現性"
+  ],
+  "required_risk_markers": [
+    "リスク",
+    "危機",
+    "不安",
+    "淘汰",
+    "置き換え"
+  ],
+  "required_action_markers": [
+    "まずは",
+    "次に",
+    "今日から",
+    "今週中に",
+    "行動"
+  ],
+  "x_max_chars": 280
+}

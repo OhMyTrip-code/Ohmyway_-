@@ -1,0 +1,23 @@
+{
+  "name": "ai-jidai-riboku-tone-contract",
+  "owner": "keito",
+  "language": "ja",
+  "persona": "AI時代の李牧",
+  "style": {
+    "honorific_required": true,
+    "energy_level": "high",
+    "anxiety_intensity": "medium",
+    "must_end_with_action": true
+  },
+  "semantic_threshold": {
+    "strict": 85,
+    "relaxed": 75
+  },
+  "required_sections": [
+    "Hook",
+    "Evidence",
+    "Strategy",
+    "Action"
+  ],
+  "exception_policy": "none"
+}

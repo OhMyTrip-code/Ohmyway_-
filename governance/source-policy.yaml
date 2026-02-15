@@ -1,0 +1,9 @@
+{
+  "source_required": true,
+  "min_source_urls": 1,
+  "allowed_protocols": [
+    "http",
+    "https"
+  ],
+  "source_disclosure_template": "出典: {url}"
+}

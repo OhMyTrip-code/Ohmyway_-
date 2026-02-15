@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+content/prompts/*/
+content/drafts/*/
+content/final/*/
+reports/tone-check/*.json
+
+data/topics/*.json
